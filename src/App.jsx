@@ -42,7 +42,7 @@ function App() {
       <section className="hero">
         <div className="heart">💔</div>
 
-        <p className="eyebrow">я тебе преснюсь,малалетка</p>
+        <p className="eyebrow">я тебе приснюсь,малалетка</p>
 
         <h1>
           КРАСНЫЙ <span>ОТЧЁТ</span>
